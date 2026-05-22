@@ -1,0 +1,21 @@
+/*
+!/src/
+
+# 保留必要的基本文件
+!/.gitignore
+!/README.md
+
+# 忽略构建产物
+build/
+*.o
+*.exe
+*.out
+
+# 忽略 IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略 macOS 垃圾
+.DS_Store
